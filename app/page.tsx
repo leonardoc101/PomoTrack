@@ -20,7 +20,7 @@ export default function Home() {
   //Combined handleEmail and handlePassword into handleSubmit
   const handleSubmit = (e: React.SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
-    alert(`Email: ${emailInput} / Password: ${passwordInput}`);
+    alert('Sign-in is coming soon');
   };
 
   //placeholder for Google login functionality
@@ -42,7 +42,7 @@ export default function Home() {
               onChange={(e) => setEmail(e.target.value)}
             />
             <input
-              type="text"
+              type="password"
               placeholder="password..."
               className="login-input"
               value={passwordInput}
